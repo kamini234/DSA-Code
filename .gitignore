@@ -1,0 +1,28 @@
+# ====================================================================
+# Visual Studio Code Local Workspace Settings
+# ====================================================================
+# Ignore the hidden .vscode directory except for shared configurations.
+.vscode/
+# Alternatively, if you want to share launch/task configurations but ignore settings:
+# .vscode/settings.json
+# .vscode/tasks.json
+# .vscode/launch.json
+
+# ====================================================================
+# Compiled Binaries & Build Output
+# ====================================================================
+# Ignore compiled Java bytecode files, C/C++ object files, or executables
+*.class
+*.exe
+*.o
+*.out
+
+# If the 'lib' folder contains dependency jars or compiled artifacts, ignore them:
+# lib/
+# (Comment out or remove 'lib/' if you intend to track specific manually added external library files)
+
+# ====================================================================
+# Operating System Metadata Files
+# ====================================================================
+.DS_Store
+Thumbs.db
