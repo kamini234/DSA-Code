@@ -8,15 +8,17 @@ public class Palindrom {
         int digit=n%10;
         rev=rev*10+digit;
         n=n/10;
+    }
         if(originl==rev){
             System.out.println("Plandrom");
         }
         else{
             System.out.println("Not Plandrom");
         }
-    }
+    
    } 
    public static void main(String[] args) {
     palindrom(1221);
+    palindrom(1223);
    }
 }
